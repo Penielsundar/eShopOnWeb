@@ -1,4 +1,6 @@
 name: eShopOnWeb Build and Test
+permissions:
+  contents: read
 
 #Triggers (uncomment line below to use it - This is Test 2 )
 on: [push, workflow_dispatch]
